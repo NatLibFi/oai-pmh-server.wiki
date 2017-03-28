@@ -1,7 +1,7 @@
 # Without backend
 
-![Without backend](images/Component \(Without Backend\).png)
+![Without backend](images/Component - Without Backend.png)
 # With backend
-![Without backend](images/Component \(Backend\).png)
+![Without backend](images/Component - Backend.png)
 # With Backend & DB
-![Without backend](images/Component \(Backend with DB\).png)
+![Without backend](images/Component - Backend with DB.png)
